@@ -269,7 +269,7 @@ em {
 
 .hero-body.hero-body-strong {
     font-size: clamp(1.15rem, 2vw, 1.4rem);
-    font-weight: 600;
+    font-weight: 400;
     color: var(--text);
     line-height: 1.45;
     letter-spacing: -0.01em;
@@ -278,6 +278,10 @@ em {
     border-left: 4px solid var(--accent);
     border-radius: var(--radius);
     padding: 18px 22px;
+}
+
+.hero-body.hero-body-strong strong {
+    font-weight: 700;
 }
 
 @media (max-width: 768px) {
