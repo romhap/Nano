@@ -267,6 +267,15 @@ em {
     line-height: 1.7;
 }
 
+.hero-body.hero-body-strong {
+    font-size: clamp(1.15rem, 2vw, 1.4rem);
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+    max-width: 540px;
+}
+
 .hero-cta {
     display: flex;
     align-items: center;
