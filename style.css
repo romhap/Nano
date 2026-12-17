@@ -274,6 +274,18 @@ em {
     line-height: 1.45;
     letter-spacing: -0.01em;
     max-width: 540px;
+    background: rgba(0, 71, 255, 0.07);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+}
+
+@media (max-width: 768px) {
+    .hero-body.hero-body-strong {
+        border-left: 0;
+        border-top: 4px solid var(--accent);
+        padding: 16px 18px;
+    }
 }
 
 .hero-cta {
